@@ -174,7 +174,7 @@ h1, h2, h3 { font-family: var(--font-display); letter-spacing: -0.025em; line-he
 
 /* Cards */
 .cards { padding: 72px 0; }
-.card-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.card-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
 .card {
   display: flex; flex-direction: column;
   background: var(--bg-raised); border: 1px solid var(--hairline); border-radius: 24px;
