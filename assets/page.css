@@ -53,3 +53,17 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-
 
 footer { margin-top: 56px; color: var(--text-tertiary); font-size: 14px; display: flex; gap: 20px; flex-wrap: wrap; }
 footer a { color: var(--text-tertiary); }
+
+/* Crew guides: crew-guide, thames-path-100-crew-guide, south-downs-way-100-crew-guide */
+ol { padding-left: 1.4em; margin: 8px 0; }
+p + ul, p + ol, ul + p, ol + p, table + p, .notice + p { margin-top: 12px; }
+.notice { margin: 20px 0; padding: 16px 20px; border: 1px solid var(--hairline); border-left: 3px solid var(--accent); border-radius: 12px; background: rgba(255,255,255,0.03); }
+table { width: 100%; border-collapse: collapse; margin: 16px 0; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; vertical-align: top; padding: 9px 10px 9px 0; border-bottom: 1px solid var(--hairline); font-size: 15px; color: var(--text-secondary); }
+th:last-child, td:last-child { padding-right: 0; }
+thead th { color: var(--text-primary); font-size: 13px; line-height: 1.3; vertical-align: bottom; }
+tbody th { color: var(--text-primary); font-weight: 600; }
+.stop { padding: 16px 20px; border: 1px solid var(--hairline); border-radius: 12px; background: rgba(255,255,255,0.03); margin-top: 12px; }
+.times td, .stop a { white-space: nowrap; }
+.stop h3 { margin: 0 0 6px; font-size: 18px; }
+@media (max-width: 420px) { th, td { font-size: 14px; } }
