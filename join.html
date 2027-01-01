@@ -35,24 +35,24 @@
   <a class="home" href="/"><img src="/assets/img/icon-256.png" alt="" width="32" height="32">Crew Control</a>
 
   <h1>You're invited to crew</h1>
-  <p class="lede">Your captain's planned the race in Crew Control. Once you've joined you'll be able to see which stops you're down for and when you need to leave. It's free.</p>
+  <p class="lede">Your captain, who sent you this link, has planned the race in Crew Control. Once you've joined you'll be able to see which stops you're down for and when you need to leave. It's free.</p>
 
   <ol class="steps">
     <li>
       <strong>1. Get the app</strong>
-      <p>You'll need an iPhone or iPad with iOS 27 or later.</p>
+      <p>You'll need an iPhone or iPad. If the app won't install, update your iPhone or iPad and try again.</p>
       <a class="button" href="https://apps.apple.com/app/id6777703899">Get Crew Control</a>
     </li>
     <li id="open-step" hidden>
       <strong>2. Come back here and open your invite</strong>
-      <p>This link has your place on the crew saved in it, so don't lose the message it came in.</p>
+      <p>This link only works for one person, so don't lose the message it came in.</p>
       <a class="button" id="open">Open my invite</a>
       <button class="button quiet" id="copy" type="button">Copy the link instead</button>
       <p id="copied" role="status"></p>
     </li>
     <li id="no-token" hidden>
       <strong>2. Ask for the link again</strong>
-      <p>There's no invite code in this one. Ask your captain to send it again from the Crew screen.</p>
+      <p>Part of this link is missing. Ask your captain to send it again from the Crew screen.</p>
     </li>
   </ol>
 
@@ -79,7 +79,7 @@
       const status = document.getElementById('copied');
       try {
         await navigator.clipboard.writeText(link);
-        status.textContent = 'Copied. In the app, choose Paste invite.';
+        status.textContent = 'Copied. Open Crew Control, sign in, then tap the button to paste your invite.';
       } catch {
         status.textContent = link;
       }
