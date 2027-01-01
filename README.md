@@ -4,6 +4,8 @@ Static site for Crew Control, served by GitHub Pages at https://www.crewcontrol.
 
 - `index.html` + `assets/home.css`: marketing page
 - `support/`, `privacy/` + `assets/page.css`: text pages
+- `crew-guide.html`, `thames-path-100-crew-guide.html`, `south-downs-way-100-crew-guide.html` + `assets/page.css`: crewing guides. Race facts come from the organiser's page: recheck them, and the "checked on" date, before each race
+- `sitemap.xml`: add new public pages here
 - `.well-known/`: universal links (`apple-app-site-association`) and Android `assetlinks.json`. `_config.yml` makes Jekyll publish this folder.
 - `assets/shots/`: app screenshots, 990px wide WebP (3× the ~300px phone frame, so they stay sharp on Retina)
 - `assets/img/`: icon sizes, App Store badge, `og.png` share image (1200×630)
