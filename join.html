@@ -4,13 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>You're invited to crew · Crew Control</title>
-<meta name="description" content="Join your crew's race plan in Crew Control: when to leave, what to hand over and who's where.">
+<meta name="description" content="Join the crew and you'll be able to see the plan, and when you need to be at each stop.">
 <meta name="robots" content="noindex">
 <!-- The address holds the invite, so don't pass it on to other sites. -->
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#0c0d0a">
 <meta property="og:title" content="You're invited to crew">
-<meta property="og:description" content="Join your crew's race plan in Crew Control: when to leave, what to hand over and who's where.">
+<meta property="og:description" content="Join the crew and you'll be able to see the plan, and when you need to be at each stop.">
 <meta property="og:image" content="https://www.crewcontrol.app/assets/img/og.png">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
@@ -35,31 +35,31 @@
   <a class="home" href="/"><img src="/assets/img/icon-256.png" alt="" width="32" height="32">Crew Control</a>
 
   <h1>You're invited to crew</h1>
-  <p class="lede">Your captain has put the race plan in Crew Control. Join and you'll see when to leave for each stop, what to hand over and who's where. It's free.</p>
+  <p class="lede">Your captain, who sent you this link, has planned the race in Crew Control. Once you've joined you'll be able to see which stops you're down for and when you need to leave. It's free.</p>
 
   <ol class="steps">
     <li>
       <strong>1. Get the app</strong>
-      <p>For iPhone and iPad on iOS 27 or later.</p>
+      <p>You'll need an iPhone or iPad. If the app won't install, update your iPhone or iPad and try again.</p>
       <a class="button" href="https://apps.apple.com/app/id6777703899">Get Crew Control</a>
     </li>
     <li id="open-step" hidden>
       <strong>2. Come back here and open your invite</strong>
-      <p>Your place on the crew is saved in this link.</p>
+      <p>This link only works for one person, so don't lose the message it came in.</p>
       <a class="button" id="open">Open my invite</a>
       <button class="button quiet" id="copy" type="button">Copy the link instead</button>
       <p id="copied" role="status"></p>
     </li>
     <li id="no-token" hidden>
       <strong>2. Ask for the link again</strong>
-      <p>This one is missing its invite code. Ask your captain to share it again from the Crew screen.</p>
+      <p>Part of this link is missing. Ask your captain to send it again from the Crew screen.</p>
     </li>
   </ol>
 
   <noscript><p>Once the app is installed, go back to the message from your captain and tap the link again.</p></noscript>
 
-  <h2>Not on an iPhone, or can't update?</h2>
-  <p>There's no public Android app yet. Tell your captain, so they can send you your stops and times another way.</p>
+  <h2>What if I haven't got an iPhone, or can't update?</h2>
+  <p>There isn't an Android app yet, sorry. Let your captain know, and they can send you your stops and times some other way.</p>
 
   <footer>
     <a href="/">Crew Control</a>
@@ -79,7 +79,7 @@
       const status = document.getElementById('copied');
       try {
         await navigator.clipboard.writeText(link);
-        status.textContent = 'Copied. In the app, choose Paste invite.';
+        status.textContent = 'Copied. Open Crew Control, sign in, then tap the button to paste your invite.';
       } catch {
         status.textContent = link;
       }
